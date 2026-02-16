@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DevOps CI/CD Automation Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1f4037, #99f2c8);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: white;
+            width: 90%;
+            max-width: 800px;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            text-align: center;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #1f4037;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #444;
+            margin-bottom: 20px;
+            font-weight: normal;
+        }
+
+        p {
+            color: #666;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #1f4037;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9rem;
+        }
+
+        .footer {
+            margin-top: 25px;
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>🚀 DevOps Automation Demo</h1>
+        <h2>End-to-End CI/CD | ChatOps | Static Deployment</h2>
+
+        <p>
+            This web application is automatically built, tested, and deployed 
+            using a Git-based CI/CD pipeline integrated with Slack notifications 
+            and hosted on a cloud platform.
+        </p>
+
+        <div>
+            <span class="badge">GitHub Actions</span>
+            <span class="badge">CI/CD Pipeline</span>
+            <span class="badge">Slack ChatOps</span>
+            <span class="badge">Netlify Deployment</span>
+        </div>
+
+        <div class="footer">
+            © 2026 DevOps Virtual Lab Experiment
+        </div>
+    </div>
+
+</body>
+</html>
